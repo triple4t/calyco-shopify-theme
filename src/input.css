@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Calyco Styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#F0C85A] text-[#493657] px-6 py-3 rounded-lg font-medium hover:bg-[#e6b800] transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-[#493657] text-white px-6 py-3 rounded-lg font-medium hover:bg-[#3a2b45] transition-colors;
+  }
+  
+  .text-primary {
+    @apply text-[#493657];
+  }
+  
+  .text-accent {
+    @apply text-[#F0C85A];
+  }
+  
+  .bg-primary {
+    @apply bg-[#f9f6f2];
+  }
+  
+  .border-primary {
+    @apply border-[#e5e0d8];
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}

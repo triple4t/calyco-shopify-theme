@@ -1,0 +1,20 @@
+{
+  "name": "calyco-shopify-theme",
+  "version": "1.0.0",
+  "description": "Calyco Paint Company Shopify Theme",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/theme.css --watch",
+    "build:css:prod": "tailwindcss -i ./src/input.css -o ./assets/theme.css --minify",
+    "dev": "shopify theme dev",
+    "deploy": "shopify theme push"
+  },
+  "keywords": ["shopify", "theme", "paint", "colors"],
+  "author": "Calyco",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6"
+  }
+}
